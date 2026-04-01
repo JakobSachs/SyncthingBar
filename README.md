@@ -24,4 +24,4 @@ make clean # remove build artifacts
 
 ## Screenshot
 
-TODO
+<img width="900" height="643" alt="image" src="https://github.com/user-attachments/assets/a1330fec-5678-427b-a671-d873899098a0" />
